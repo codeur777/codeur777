@@ -1,9 +1,9 @@
 # 💫 About Me:
-🌱 Je suis Nawfal IBRAHIM, actuellement en apprentissage de nouvelle technologie IA <br><br>📫 Comment me joindre nawfalibrahim68@gmail .com<br><br> Toujours professionnel, rapide quelque soit l'heure ⚡
-🎯 Étudiant en Informatique | Développeur Full Stack 
+Je suis Nawfal IBRAHIM, actuellement en apprentissage de nouvelle technologie IA <br><br>📫 Comment me joindre nawfalibrahim68@gmail .com<br><br> Toujours professionnel, rapide quelque soit l'heure
+Étudiant en Informatique | Développeur Full Stack 
 
 📍 **Localisation :** Lomé, Togo  
-🎓 **Formation :** Étudiant en fin de parcours à **IAI-TOGO** (Institut Africain d'Informatique) 
+🎓 **Titre :** **Développeur Full-Stack**  
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/nawfal_ibrahim14) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/falisco1208) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nawfalibrahim68@gmail.com) 
